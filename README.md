@@ -1,16 +1,48 @@
-## Hi there 👋
+# Hi 👋 I'm Zeenaat
 
-<!--
-**zeenaat13/zeenaat13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Entry-Level Data Analyst | Python | SQL | Power BI  
+Currently seeking my first Data Analyst role
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- BTech in Computer Science
+- Recently completed Data Analytics training
+- Hands-on with Python, SQL, Excel, and Power BI
+- Passionate about turning data into insights
+- Actively applying for Junior / Entry-Level Data Analyst roles
+
+---
+
+## 🛠 Technical Skills
+- Python (Pandas, NumPy)
+- SQL (MySQL)
+- Power BI
+- Excel
+- Git & GitHub
+
+---
+
+## 📂 Projects
+🔹 Customer Churn Analysis  
+🔹 Financial Dashboard (Power BI)  
+🔹 SQL Case Studies  
+
+---
+
+## 🌱 Currently Learning
+- Advanced SQL
+- Data Storytelling
+- Statistics
+
+---
+
+## 🎯 Career Goal
+To start my career as a Data Analyst and grow into advanced analytics roles.
+
+---
+
+## 📫 Contact
+Email: zeenat.hussain.1999@gmail.com
+LinkedIN: 
+
